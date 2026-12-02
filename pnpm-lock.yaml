@@ -171,7 +171,7 @@ importers:
         version: 2.0.178
       chessops:
         specifier: ^0.15.1
-        version: 0.15.1
+        version: 0.15.2
       dayjs:
         specifier: ^1.11.23
         version: 1.11.23
@@ -446,8 +446,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  chessops@0.15.1:
-    resolution: {integrity: sha512-hQDwv90AFkrPEsRJBebh3ZE+xDga25TCCv4lavNT2plZmd33UKNFYaZsE+7rafMbnBRrDEWUVsSYFqY3qCIGZw==}
+  chessops@0.15.2:
+    resolution: {integrity: sha512-hmszjYaj+ANrWja8NZdo9qEHP/CDMcfsrR6WDHaZ9qYdI+YIeE9HIydt9T/qMS9Sug1QZ3bpGleb+RB7lR8usA==}
 
   dayjs@1.11.23:
     resolution: {integrity: sha512-QDTCU0M0MxR3hQfnlDJfwekQiaanm1ubOD231u73WBckQ/fsamwRLiE2GBz6D3a/xF1NgfiDLJjXBa1hYOYTtQ==}
@@ -617,7 +617,7 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  chessops@0.15.1:
+  chessops@0.15.2:
     dependencies:
       '@badrap/result': 0.3.1
 
